@@ -1,4 +1,4 @@
-# Tuấn Khương — Living Academic Portfolio v2.0
+# Khuong Vo — Living Academic Portfolio v2.0
 
 A static academic website for https://tkmnote1.github.io/. English content is maintained in Markdown, and a Python builder generates the deployable `docs/` directory. The release includes the existing 19 pages plus 7 new pages. No private drafts, invented publications or unverified empirical results are included.
 

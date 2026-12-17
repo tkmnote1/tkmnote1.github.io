@@ -1,7 +1,7 @@
 #set page(paper: "a4", margin: 2.5cm)
 #set text(size: 11pt)
 = Permutation symmetry of a ReLU network
-_Tuấn Khương — Expository study note_
+_Khuong Vo — Expository study note_
 
 Consider a network with one hidden layer,
 $ f(x) = W_2 sigma(W_1 x + b_1) + b_2. $

@@ -1,7 +1,7 @@
 #set page(paper: "a4", margin: 2.5cm)
 #set text(size: 11pt)
 = Title of mathematical note
-_Tuấn Khương — Expository study note_
+_Khuong Vo — Expository study note_
 
 == Definition and assumptions
 State the objects and assumptions precisely.

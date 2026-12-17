@@ -1,6 +1,6 @@
 # Academic CV
 
-**Tuấn Khương** · Undergraduate mathematics student
+**Khuong Vo** · Undergraduate mathematics student
 
 [GitHub — tkmnote1](https://github.com/tkmnote1)
 

@@ -52,7 +52,7 @@ def profile_identity():
         if portrait.startswith('assets/') and (ROOT/portrait).is_file():
             return f'<div class="identity"><img src="{e(portrait,quote=True)}" alt="{e(s["name"])} portrait"></div>'
         raise ValueError('Portrait must be an existing local asset under assets/')
-    return '<div class="identity" aria-label="Tuấn Khương monogram">TK</div>'
+    return f'<div class="identity" aria-label="{e(s["name"],quote=True)} monogram">KV</div>'
 def focus_panel():
     steps=''.join(f'<li class="milestone {e(m["state"].replace(" ","-"))}"><span class="step-dot" aria-hidden="true"></span><strong>{e(m["name"])}</strong><small>{e(m["state"].title())}</small></li>' for m in status['milestones'])
     return f'''<section class="focus-section"><div class="section-head"><h2>Current research</h2><a href="current-research.html">Full overview →</a></div><div class="focus-panel"><div><div class="eyebrow">Active research · {e(status['status'])}</div><h3>{e(status['title'])}</h3><p>{e(status['summary'])}</p><div class="actions"><a class="btn primary" href="current-research.html">Research question</a><a class="btn" href="roadmap.html">View roadmap</a></div></div><div class="milestone-panel"><div class="eyebrow">Research lifecycle</div><ol class="milestones">{steps}</ol><small class="muted">Planning status, not measured experimental progress.</small></div></div></section>'''
