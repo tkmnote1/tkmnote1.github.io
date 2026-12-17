@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0"><channel><title>Tuấn Khương — Research journal</title><link>https://tkmnote1.github.io/journal.html</link><description>Curated academic research updates</description><item><title>Establishing a living portfolio</title><link>https://tkmnote1.github.io/journal-2026-12-17.html</link><guid>https://tkmnote1.github.io/journal-2026-12-17.html</guid><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><description>&lt;h1&gt;Establishing a living portfolio&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;17 December 2026 · Portfolio milestone&lt;/strong&gt;&lt;/p&gt;
+&lt;h2&gt;Decisions&lt;/h2&gt;
+&lt;p&gt;Organize public research around weight-space reasoning, statistical inverse problems and exploratory inverse game theory. Maintain separate pages for projects, publications and mathematical notes.&lt;/p&gt;
+&lt;h2&gt;Evidence&lt;/h2&gt;
+&lt;p&gt;The research agenda and learning topics have been identified. No new experimental result or publication is reported in this entry.&lt;/p&gt;
+&lt;h2&gt;Open questions&lt;/h2&gt;
+&lt;p&gt;Which theoretical questions are sufficiently precise and tractable for the next research milestone? Which materials are suitable for public release?&lt;/p&gt;
+&lt;h2&gt;Next steps&lt;/h2&gt;
+&lt;p&gt;Review the public descriptions, verify project links, and update the journal when meaningful progress is made.&lt;/p&gt;
+</description></item><item><title>Weight-space protocol planning</title><link>https://tkmnote1.github.io/journal-2026-12-02.html</link><guid>https://tkmnote1.github.io/journal-2026-12-02.html</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><description>&lt;h1&gt;Weight-space protocol planning&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;2 December 2026 · Research planning&lt;/strong&gt;&lt;/p&gt;
+&lt;h2&gt;Decisions&lt;/h2&gt;
+&lt;p&gt;A comparison between symmetry-aware prediction aggregation and a repeated-prediction baseline was planned. The protocol separates calibration and evaluation data and controls inference budgets.&lt;/p&gt;
+&lt;h2&gt;Evidence versus hypothesis&lt;/h2&gt;
+&lt;p&gt;Permutation invariance of the represented MLP function follows from the architecture. Whether measured permutation sensitivity predicts a useful improvement in reasoning performance remains an empirical hypothesis.&lt;/p&gt;
+&lt;h2&gt;Next steps&lt;/h2&gt;
+&lt;p&gt;Implement reproducible offline checks and finalize the execution configuration before running a pilot. No completed experiment or measured gain is claimed here.&lt;/p&gt;
+</description></item></channel></rss>
