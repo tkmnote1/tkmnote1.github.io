@@ -13,3 +13,7 @@ A place to record research reading in a way that supports independent thinking r
 For each paper, record the citation, problem, assumptions, main result, proof idea, limitations, and a possible follow-up question. Distinguish the authors' claims from personal interpretations. Link to a canonical paper page only after bibliographic details have been checked.
 
 No individual paper entry is listed until its bibliographic details and notes have been reviewed.
+
+## From reading to research
+
+[Candidate open questions](open-questions.html) · [Research roadmap](roadmap.html). These links organize reading around possible research questions rather than claiming that a literature gap has already been verified.

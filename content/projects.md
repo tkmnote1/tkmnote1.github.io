@@ -15,3 +15,7 @@ Research projects and learning experiments. Each project has an explicit status;
 ## Reproducibility
 
 Code, data provenance, environment information, and experimental reports will be linked when they are ready to share. Private repositories are not linked from this public portfolio.
+
+## Current focus
+
+[Current research](current-research.html) · [Open research questions](open-questions.html)

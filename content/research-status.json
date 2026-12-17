@@ -1,0 +1,25 @@
+{
+  "focus": {
+    "title": "Symmetry-aware reasoning in neural-network weight space",
+    "summary": "Investigating whether sensitivity to equivalent parameter representations can help predict the benefit of symmetry-aware aggregation.",
+    "status": "Protocol development",
+    "milestones": [
+      {
+        "name": "Question formulated",
+        "state": "defined"
+      },
+      {
+        "name": "Framework & protocol",
+        "state": "in progress"
+      },
+      {
+        "name": "Pilot evaluation",
+        "state": "planned"
+      },
+      {
+        "name": "Public results",
+        "state": "planned"
+      }
+    ]
+  }
+}

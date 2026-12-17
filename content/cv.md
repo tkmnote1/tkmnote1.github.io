@@ -28,3 +28,7 @@ Python, R, C/C++, Typst; probability, statistics, mathematical analysis, linear 
 See [Publications](publications.html) for verified public records and [GitHub](https://github.com/tkmnote1) for my profile.
 
 This is a preliminary public CV. Institutional affiliation, exact education dates, awards, contact email and formal credentials will be added after verification.
+
+## Research portfolio
+
+[Current research](current-research.html) · [Research timeline](timeline.html) · [Mathematical library](library.html)

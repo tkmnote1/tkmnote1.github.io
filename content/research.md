@@ -28,3 +28,7 @@ Questions include how permutation sensitivity relates to prediction quality, how
 - Separate mathematical guarantees from empirical evidence.
 - Document baselines, uncertainty, reproducibility, and failure cases.
 - Release only material that is ready for public review.
+
+## Research workspace
+
+[Current research](current-research.html) · [Roadmap](roadmap.html) · [Timeline](timeline.html) · [Open questions](open-questions.html)
